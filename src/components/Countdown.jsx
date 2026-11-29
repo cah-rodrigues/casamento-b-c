@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 function Countdown() {
-  const targetDate = new Date("2027-01-03T16:00:00");
+  const targetDate = new Date("2027-01-03T15:00:00");
 
   const calculateTimeLeft = () => {
     const difference = targetDate - new Date();
@@ -34,7 +34,7 @@ function Countdown() {
   }, []);
 
   return (
-    <div className="mt-12 flex gap-4 flex-wrap justify-center">
+    <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 justify-center">
 
       <Card value={timeLeft.dias} label="DIAS" />
       <Card value={timeLeft.horas} label="HORAS" />
@@ -47,7 +47,7 @@ function Countdown() {
 
 function Card({ value, label }) {
   return (
-    <div className="bg-white/10 backdrop-blur-md rounded-3xl px-6 py-5 min-w-[100px] shadow-xl">
+    <div className="bg-white/10 backdrop-blur-md rounded-3xl px-3 py-4 md:px-6 md:py-5 w-full min-w-0 text-center shadow-xl">
 
       <h2 className="text-3xl md:text-5xl font-light text-white">
         {value}
