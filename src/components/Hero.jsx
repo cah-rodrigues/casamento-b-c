@@ -1,4 +1,4 @@
-import fotoCasal from "../assets/casal.jpeg";
+import fotoCasal from "../assets/pre-wedding-foto.jpg";
 import Countdown from "./Countdown";
 import SpotifyPlayer from "./SpotifyPlayer";
 
