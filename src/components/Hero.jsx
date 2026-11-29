@@ -20,23 +20,35 @@ function Hero() {
             {/*Conteúdo*/}
             <div className="mt-12 relative z-10 flex h-full flex-col items-center justify-center text-center text-white px-6">
 
-                <p className="mb-4 uppercase tracking-[0.4em] text-sm md:text-base">
-                    Save The Date
+                <p className="mb-2 uppercase tracking-[0.4em] text-sm md:text-base">
+                    Nosso Casamento
                 </p>
 
-                <h1 className="font-serif text-8xl md:text-8xl mb-6">
-                    Breno & Carla
+               <h1 className="font-serif text-3xl sm:text-4xl md:text-6xl mb-4 leading-tight">
+                <span className="block md:inline">Breno Daniel</span>{" "}
+                 <span className="block md:inline">&</span>{" "}
+                <span className="block md:inline">Carla Cristina</span>
                 </h1>
 
-                <p className="uppercase tracking-[0.25em] text-sm md:text-3xl">
+                <p className="uppercase tracking-[0.25em] text-xs sm:text-sm md:text-2xl">
                     03 de Janeiro de 2027 <br />
                     Rochedo - MS
                 </p>
 
                 <Countdown/>
 
-                <p className="mt-10 uppercase tracking-[0.2em] text-sm md:text-1xl">
-                    Em breve mais informações <br />
+                <a
+                    href="https://us06web.zoom.us/j/89650784391?pwd=K2OTkLpQTJNSVtuVrfntQFdluM6cf4.1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex items-center gap-3 rounded-full border border-white/70 bg-white/20 px-7 py-4 text-white backdrop-blur-sm transition hover:bg-white/30"
+                    >
+                <span>▷</span>
+                Assistir à cerimônia pelo Zoom
+                </a>
+
+                <p className="mt-8 uppercase tracking-[0.2em] text-sm md:text-1xl">
+                    Será uma alegria ter você conosco <br />
                     ♡ <br />
                     Com carinho, Breno & Carla <br />
                 </p>
