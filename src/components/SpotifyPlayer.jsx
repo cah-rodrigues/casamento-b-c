@@ -18,7 +18,7 @@ function SpotifyPlayer() {
 
       <iframe
         style={{ borderRadius: "12px" }}
-        src="https://open.spotify.com/embed/playlist/5feKZY1YnaDq9zxknr0gjl?utm_source=generator&theme=0&si=5c36092e11b04337"
+        src="https://open.spotify.com/embed/playlist/7u7koaI1MyNmLCUhmAhvsk?utm_source=generator&si=f8dfc97497674d87" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"
         width="100%"
         height="152"
         frameBorder="0"
